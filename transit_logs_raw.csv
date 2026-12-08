@@ -1,0 +1,31 @@
+trip_id,route_code,station_name,scheduled_dep,actual_dep,passenger_load
+trp-101,R-12,Central Stn,08:15 AM,08:22 AM,64.0
+TRP102,Route 12,CNTRL,23:50,00:08,31.0
+trp-101,R12,Central Station,08:15,08:22,64.0
+TRP103,r-04,North Terminal,05:30 PM,05:28 PM,-12.0
+TRP104,,Harbor Jct.,14:10,14:45,185.0
+trp-105,R-04,N. Terminal,06:15 PM,06:34 PM,78.0
+TRP106,Route 08,Tech Park,09:05 AM,09:06 AM,52.0
+TRP107,r8,TECH PRK,17:45,18:12,
+TRP108,R-12,Harbor Junction,23:55,00:19,24.0
+TRP109,R-08,Central Stn,12:30 PM,12:39 PM,45.0
+trp-110,Route 04,Harbor Jct.,07:45 AM,07:59 AM,88.0
+TRP111,r12,Tech Park,08:40 AM,08:56 AM,94.0
+TRP112,R-08,N. Terminal,10:15,10:14,37.0
+trp-113,R-12,CNTRL,13:20,13:25,142.0
+TRP114,,Central Station,04:50 PM,05:14 PM,105.0
+TRP115,Route 08,TECH PRK,18:05,18:27,91.0
+trp-116,r-04,Harbor Junction,20:30,20:33,29.0
+TRP117,R12,North Terminal,23:48,00:11,19.0
+TRP118,R-08,Central Stn,07:10 AM,07:12 AM,-5.0
+trp-115,R-08,Tech Park,18:05,18:27,91.0
+TRP119,Route 12,Harbor Jct.,09:30 AM,09:41 AM,68.0
+TRP120,R-04,CNTRL,11:45,11:48,
+trp-121,r8,N. Terminal,02:15 PM,02:19 PM,41.0
+TRP122,R-12,TECH PRK,16:40,17:03,99.0
+TRP123,Route 04,Central Station,05:55 PM,06:18 PM,112.0
+trp-124,R-08,Harbor Junction,21:10,21:11,22.0
+TRP125,,North Terminal,08:00 AM,08:17 AM,84.0
+TRP126,R12,Central Stn,23:52,00:15,16.0
+trp-127,r-04,Tech Park,01:10 PM,01:14 PM,53.0
+TRP128,Route 08,Harbor Jct.,19:25,19:39,67.0
