@@ -1,0 +1,6 @@
+variable,failed_count,failed_percent
+glucose,2,7.14
+temperature,2,7.14
+systolic_bp,2,7.14
+diastolic_bp,2,7.14
+wait_mins,0,0.0
