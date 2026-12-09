@@ -1,0 +1,5 @@
+route_code,total_trips,on_time_trips,severe_delay_trips,on_time_percent,severe_delay_percent
+R-04,7,3,2,42.86,28.57
+R-08,9,4,2,44.44,22.22
+R-12,10,0,6,0.0,60.0
+UNASSIGNED,3,0,3,0.0,100.0
